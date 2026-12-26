@@ -1,0 +1,16 @@
+Maloney Family Archive — latest published source export
+
+Source: current Sites source repository (not the older HTML Library backup)
+Project ID: appgprj_6b2ce0d370d88191a99612462405223f
+Published Site version: 51
+Source branch: main
+Source commit: 06b92240f982c07581fbaa0b46eea0c857341516
+Source commit time: 2026-12-25T02:33:16Z
+
+Included:
+- dist/index.html (bundled HTML, CSS, JavaScript, genealogy data, and assets used by the published static site)
+- .openai/hosting.json (Sites hosting configuration)
+
+Excluded:
+- .git metadata
+- short-lived repository credentials or other secrets
